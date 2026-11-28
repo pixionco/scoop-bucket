@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Lumin CLI: run Lumin test runs from your repository and CI.",
   "homepage": "https://github.com/pixionco/lumin",
   "license": {
@@ -8,12 +8,12 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/pixionco/lumin/releases/download/v0.5.0/lumin-win-x64.zip",
-      "hash": "53beb2a1d94fcd1b53f54a29b38278ae2328c4b668de1b01735a14cf59b48d0f"
+      "url": "https://github.com/pixionco/lumin/releases/download/v0.6.0/lumin-win-x64.zip",
+      "hash": "3de4a3e95085c8323ad2bff83246b4ed02fd16ba5cc7aaefe83f14c932a55590"
     },
     "arm64": {
-      "url": "https://github.com/pixionco/lumin/releases/download/v0.5.0/lumin-win-arm64.zip",
-      "hash": "68138d9dc0def811cb8c690752fdace91a4270df11d15fa1feb80def5cf36746"
+      "url": "https://github.com/pixionco/lumin/releases/download/v0.6.0/lumin-win-arm64.zip",
+      "hash": "f8e3b01b8050d34f96b014568c170bcd363cc040ad710eaaf52629a2559ce8b5"
     }
   },
   "bin": "lumin.exe"
